@@ -870,3 +870,7 @@
 
 /* Aanmeldknop onder de feitenrij (workshop) */
 .ws-facts-cta { margin-top: clamp(2.5rem, 4vw, 4rem); }
+
+/* Factuur-optie onder de aanmeldknoppen (workshop) */
+.ws-invoice { margin-top: 1rem; }
+.ws-invoice a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
